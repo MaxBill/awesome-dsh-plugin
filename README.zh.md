@@ -1612,7 +1612,7 @@ dsh plugin --profile web add dshmarket
 - [Max-Null/dsh-chat-rail](https://github.com/Max-Null/dsh-chat-rail) — DeepSeek Harness 画卷式消息导航栏：会话面板右侧一条竖排导轨，每条用户消息一个指示点，scroll-spy 跟随阅读位置，hover 展开画卷查看完整消息预览，点击跳转任意历史消息；与 better-sidebar 面板动画同步避让。
 - [Max-Null/dsh-node-appearance](https://github.com/Max-Null/dsh-node-appearance) — DeepSeek Harness Web GUI 会话节点外观插件：按节点类别/工具名可配置着色（左侧色条 + 淡色底），附带"显示思考过程"开关；纯前端渲染增强，改动即时生效并持久化到 DSH 用户设置文件。
 - [Max-Null/dsh-quick-toolbar](https://github.com/Max-Null/dsh-quick-toolbar) — 插钮聚合器（载体+驻场 LLM 范式）：把任何插件的散落按钮聚合到统一入口（SSiD 标题栏 / web 悬浮球）——LLM 按环境注册、右键删除=注销，纯数据零代码，不动插件源码。
-- [MaxBill/dsh-file-explorer](https://github.com/MaxBill/dsh-file-explorer) — 主栏里的文件面板，用完文件就能直接交给 agent：图标 / 列表 / 分类三种视图，点开即预览图片、PDF、Markdown、JSON、CSV/TSV、XLSX 与 DOCX（后两者由插件自行解析 zip+XML），空格弹出快速预览；支持当前目录筛选、递归子目录与按内容搜索，文本可在面板内编辑（⌘S），文件被外部改过时拦下并给出重新加载或覆盖；外部改动会实时刷新，拖拽可移动、从系统导入、拖出窗口保存，右键即可把文件夹变成 DSH 工作区或把文档送进当前对话；还有 ⌘Z 撤销、Git 状态角标、ZIP 压缩解压，以及远程访问时自动隐藏仅桌面可用的动作。
+- [MaxBill/dsh-file-explorer](https://github.com/MaxBill/dsh-file-explorer) — 文件管理器：把 DSH 主栏变成文件面板，看完文件就能直接干活 —— 文件夹右键变成工作区，文档右键进当前对话，或只插一条 @ 路径，不用开访达、不用复制路径。图标 / 列表 / 分类三种视图，拖拽即可整理；图片、PDF、Markdown、JSON、CSV、XLSX、DOCX 点开就预览，表格与 Word 由插件自己解析、不装 Office；文本可原地编辑，文件被外部改过时会先拦下。另有过滤 / 递归 / 内容搜索、空格快速预览、外部改动实时刷新、⌘Z 撤销、Git 状态角标与 ZIP 压缩解压。
 - [maxlee/dsh-prompt-manage](https://github.com/maxlee/dsh-prompt-manage) — 复用你在 DeepSeek Harness 各会话中输入过的提示词：输入框模型选择器旁的可搜索面板、用当前会话模型和可编辑的系统提示词改写草稿的魔法棒按钮，以及侧边栏里可搜索的全量提示词历史页。
 - [maxy1817/dsh-inline-edit](https://github.com/maxy1817/dsh-inline-edit) — 原地修改用户消息文字及增删附件，可在设置中选择新建分支，或在当前对话重新生成最近一条符合条件的任务主消息。
 - [mdalboni/dsh-mobile](https://github.com/mdalboni/dsh-mobile) — 移动端视口锁定、滚动溢出阻断、虚拟键盘自适应及侧边栏自动收起。
